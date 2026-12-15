@@ -6,7 +6,7 @@ tags: career
 ---
 
 Years ago I came across the concept of "Ikigai" (or "life's reason") in [a blog
-post][marc winn's blog post], along with an explanatory four-axis venn
+post][marc winn's blog post], along with an explanatory four-axis Venn
 diagram[^meme-seeding]. It introduced the idea of honing in on a life's purpose
 by way of doing what you're good at, what you enjoy, what the world needs, and
 what you can be paid for. This really resonated with me.
@@ -28,16 +28,16 @@ as I've read more about Ikigai I also have some real concerns with it:
 
 - The origins of Ikigai's introduction to English readers is via a [TED
   talk][dan buettner's ted talk] on the unusual lives of centenarians in
-  Okinawa, Japan which don't seem to relate to the venn diagram; where did that
+  Okinawa, Japan which don't seem to relate to the Venn diagram; where did that
   come from?
 
-These concerns turn out to be valid. In fact the origin of this venn diagram is
+These concerns turn out to be valid. In fact the origin of this Venn diagram is
 not Japanese at all, but instead comes from a book by Spanish Astrologist,
 Andrés Zuzunaga. [Marc Winn's blog post] combined [Andrés Zuzunaga's original
 graphic] with the idea of Ikigai presented in [Dan Buettner's TED talk] and
 voilà, a meme!
 
-Despite it's shortcomings and misappropriation I still really like this mental
+Despite its shortcomings and misappropriation I still really like this mental
 model for considering career progression and debugging gaps in a sense of
 fulfillment. Here's my translation of [Andrés Zuzunaga's original graphic] in
 English:
@@ -47,11 +47,11 @@ English:
 Ikigai is still a very real concept, just not the same one as presented by most
 of these blog posts and books. Japanese neuroscientist Ken Mogi (who has also
 written a book on Ikigai, mostly about food) has [a video][ken mogi's video]
-addressing this venn diagram with an attempt to bring the term back to an
+addressing this Venn diagram with an attempt to bring the term back to an
 original intent. In the video he proposes a new (crude, hand-drawn) diagram to
 take its place with two distinct changes:
 
-- The four circles of the venn diagram are replaced with two axis: small to big
+- The four circles of the Venn diagram are replaced with two axes: small to big
   and private to public.
 
 - Rather than Ikigai being found at the center of this diagram, he emphatically

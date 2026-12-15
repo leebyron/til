@@ -18,7 +18,7 @@ order in which they are referenced[^a-note].
 ```
 
 A footnote definition is formatted exactly like link reference
-definitions[^needs-cr]: in a box followed by a comma.
+definitions[^needs-cr]: in a box followed by a colon.
 
 ```markdown
 [^a-note]: Despite footnotes appearing numbered, the identifier can be any text.

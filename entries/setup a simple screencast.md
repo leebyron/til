@@ -1,15 +1,15 @@
 ---
-title: setup a simple screencast
+title: set up a simple screencast
 permalink: setup-a-simple-screencast
 date: 2022-01-07T22:35:43-08:00
 tags:
 ---
 
 There's plenty of good software out there for screencasting, but if you're in a
-pinch Quicktime Player does a solid job with a bit of prep.
+pinch QuickTime Player does a solid job with a bit of prep.
 
 1. Get a clear desktop and open all windows you want to screencast, not full
-   screened. Also open Quicktime Player.
+   screened. Also open QuickTime Player.
 
    - Don't forget to increase font size in any terminals, browsers, or IDEs to
      increase visibility. 100 columns works okay.

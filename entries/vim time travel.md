@@ -5,8 +5,7 @@ date: 2022-01-26T22:35:11-08:00
 tags: [vim]
 ---
 
-To undo and redo in Vim, use `u` and `⌃⇧R` ("CTRL-R" in Vim lingo, note the
-capital R) respectively. This works as you'd expect, but there are a few
+To undo and redo in Vim, use `u` and `⌃R` ("CTRL-R" in Vim lingo) respectively. This works as you'd expect, but there are a few
 shortcomings:
 
 - It is very easy to undo, but dexterously challenging to redo.

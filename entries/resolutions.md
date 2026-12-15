@@ -43,7 +43,7 @@ Have ideas for what I should try? [Get in touch](https://leebyron.com)!
 ## Addendum: Restoration framework
 
 To help explore ideas for restoration experiments, I've created a five-axis
-framework inspired by [Maslow's Heirarchy][], [Ikigai][], and [Dimensional
+framework inspired by [Maslow's Hierarchy][], [Ikigai][], and [Dimensional
 Wellness][]:
 
 1. **Physiological**: Rejuvenate the body and replenish energy. Includes sleep,
@@ -61,7 +61,7 @@ interpreted in slightly different ways, but active actions should push
 boundaries and present worthwhile challenges while passive ones should be
 restful and at times indulgent.
 
-[Maslow's Heirarchy]:
+[Maslow's Hierarchy]:
   https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs
 [Ikigai]: https://leebyron.com/til/ikigai/
 [Dimensional Wellness]:
