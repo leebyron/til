@@ -9,8 +9,8 @@ I like a tidy computer. I [don't have a desktop](./remove-mac-desktop/) and I
 [organize my config files](https://github.com/leebyron/dotfiles) within XDG
 base directories.
 
-The [XDG Base Directory Specification][xdg-base-dirs-standard] defines a way to
-lay out a user directory that's portable across environments, along with a set of
+XDG base directories define a [standard][xdg-base-dirs-standard] way to lay out
+a user directory that's portable across environments and define a set of
 environment variables that many programs will look for to determine where they
 read and write files. This is particularly nice for keeping your `~` home
 directory from becoming littered with various dot-file config scripts.
