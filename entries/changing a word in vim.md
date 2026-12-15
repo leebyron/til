@@ -7,8 +7,8 @@ tags: [vim]
 
 The `c` key starts a chord to change something. This is super useful for
 changing the word under the cursor. `cw` will change from the current position
-through the end of the current word, and `ciw` will change the whole word under the
-cursor (read: `c`hange `i`n `w`ord).
+through the end of the current word, and `ciw` will change the whole word under
+the cursor (read: `c`hange `i`n `w`ord).
 
 ---
 
