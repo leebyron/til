@@ -23,7 +23,7 @@ was truly onto something, most notably: _Leap_.
 
 [^hth]:
     Jef Raskin briefly discussed the Canon Cat's Leap innovation in a
-    [February 1992 episode](https://youtu.be/1qvrOEExlps?t=1337) of High Tech Heros,
+    [Feb 1992 episode](https://youtu.be/1qvrOEExlps?t=1337) of High Tech Heros,
     a public access show from Los Altos.
 
 The Cat keyboard is really unique. This computer has no mouse and no arrow
