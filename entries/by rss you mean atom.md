@@ -20,7 +20,7 @@ netscape.com. Meanwhile RSS was _very popular_ in the early days of the internet
 and adopted by many media companies figuring out this whole world wide web
 thing. In 2002 the version of RSS we mostly know was created by an independent
 group (retitled from "Rich Site Summary" to "Really Simple Syndication") but
-under dubious legal circumstances and under the shadow of the AOL/Netflix
+under dubious legal circumstances and under the shadow of the AOL/Netscape
 conglomerate which technically owned the copyright.
 
 Emerge [Atom], an open standard introduced in 2003 meant to replace RSS. It's
