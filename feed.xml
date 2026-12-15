@@ -3,7 +3,7 @@
   <id>https://leebyron.com/til/feed.xml</id>
   <link rel="self" type="application/atom+xml" href="https://leebyron.com/til/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://leebyron.com/til/"/>
-  <updated>2026-12-15T16:32:09.000+00:00</updated>
+  <updated>2026-12-15T16:53:05.000+00:00</updated>
   <title>Lee Byron / til</title>
   <subtitle>
     Things I've Learned: brief blurbs on miscellaneous matter.
@@ -19,7 +19,7 @@
     <id>https://leebyron.com/til/lunarpunk/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/lunarpunk/"/>
     <published>2026-11-09T14:22:49.000-08:00</published>
-    <updated>2026-11-09T23:36:39.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>lunarpunk</title>
     <author>
       <name>Lee Byron</name>
@@ -42,7 +42,7 @@
   <img src="../media/90c3cb652c38016f.webp" alt="Nausicaä of the Valley of the Wind">
 </p>
 <p>
-  Hayao Miyazaki is most known for his richer solarpunk-friendly style, but Nausicaä of the Valley of the Wind-his first film before founding Ghibli-explores a lot of this lunarpunk concepts.
+  Hayao Miyazaki is most known for his richer solarpunk-friendly style, but Nausicaä of the Valley of the Wind, which he made before co-founding Studio Ghibli, explores a lot of these lunarpunk concepts.
 </p>
 <p>
   <a href="https://www.teresavandongen.com/Ambio" target="_blank"><img src="../media/983e1d2e543336b3.jpg" alt="ambio"></a>
@@ -51,7 +51,7 @@
   A lamp powered by bioluminescent bacteria. A beautiful object by designer Teresa van Dongen.
 </p>
 <p>
-  Lunarpunk shares a lot of visual common ground with cyberpunk. The etherial glow against a dark background and individualistic rebellion. Cyberpunk is fascinated by self-reliance, assembled computers (cyberdecks), and a blurred boundary between man and machine. Lunarpunk shares the self-reliance, but with a focus on sustainable balance and a blurred boundary between man and nature. It replaces cyberpunk’s alienation with belonging, domination with decentralization, survival with sanctuary, dystopia with utopia. Instead of imagining living covertly within corporate-dominated mile-high neon advertisements, it imagines living integrated into a decentralized commune with a very-alive nature.
+  Lunarpunk shares a lot of visual common ground with cyberpunk. The ethereal glow against a dark background and individualistic rebellion. Cyberpunk is fascinated by self-reliance, assembled computers (cyberdecks), and a blurred boundary between man and machine. Lunarpunk shares the self-reliance, but with a focus on sustainable balance and a blurred boundary between man and nature. It replaces cyberpunk’s alienation with belonging, domination with decentralization, survival with sanctuary, dystopia with utopia. Instead of imagining living covertly within corporate-dominated mile-high neon advertisements, it imagines living integrated into a decentralized commune with a very-alive nature.
 </p>
 <p>
   <a href="https://www.orithegame.com/" target="_blank"><img src="../media/4a1673fa14fcb9de.jpg" alt="Ori and the Will of the Wisps"></a>
@@ -72,7 +72,7 @@
   <a href="https://www.imdb.com/title/tt21056886/?_ssoLoop=1" target="_blank"><img src="../media/dbfb2c444a53f04f.jpg" alt="Scavengers Reign"></a>
 </p>
 <p>
-  The absolutely stunning series Scavengers Reign explores this idea most deeply, following travelers lost on a foriegn world. The Mœbius-inspired illustration style is a best in class iteration of solarpunk and lunarpunk aesthetics.
+  The absolutely stunning series Scavengers Reign explores this idea most deeply, following travelers lost on a foreign world. The Mœbius-inspired illustration style is a best in class iteration of solarpunk and lunarpunk aesthetics.
 </p>
 <p>
   <a href="https://www.imdb.com/title/tt2798920/" target="_blank"><img src="../media/2748447464524dd1.webp" alt="Annihilation"></a>
@@ -81,7 +81,7 @@
   Possibly Lunarpunk adjacent, the movie Annihilation leverages this aesthetic for a darker world where nature is no longer in balance with the people around it.
 </p>
 <p>
-  Lunarpunk’s discordant tension of utopian ideals, individualistic focus, and a powerfully-alive nature presents a lot of interesting aesthetic and philosophical opportunities that, while not new, feels fresh against the flat cyber-corporate aesthetic we’re constantly surrounded by.
+  Lunarpunk’s discordant tension of utopian ideals, individualistic focus, and a powerfully-alive nature presents a lot of interesting aesthetic and philosophical opportunities that, while not new, feel fresh against the flat cyber-corporate aesthetic we’re constantly surrounded by.
 </p>]]></content>
     <rights>© 2026 Lee Byron ⸱ licensed under CC BY 4.0</rights>
   </entry>
@@ -89,7 +89,7 @@
     <id>https://leebyron.com/til/mac-xdg/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/mac-xdg/"/>
     <published>2025-01-13T23:11:42.000-08:00</published>
-    <updated>2025-01-15T07:32:34.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>mac xdg</title>
     <author>
       <name>Lee Byron</name>
@@ -100,7 +100,7 @@
   I like a tidy computer. I <a href="./remove-mac-desktop/">don’t have a desktop</a> and I <a href="https://github.com/leebyron/dotfiles" target="_blank">organize my config files</a> within XDG base directories.
 </p>
 <p>
-  XDG base directories defines a <a href="https://specifications.freedesktop.org/basedir-spec/latest/" target="_blank">standard</a> way to layout a user directory that’s portable across environments and defines a set of environment variables that many programs will look for to determine where they read and write files. This is particularly nice for keeping your <code>~</code> home directory from becoming littered with various dot-file config scripts.
+  XDG base directories define a <a href="https://specifications.freedesktop.org/basedir-spec/latest/" target="_blank">standard</a> way to lay out a user directory that’s portable across environments and define a set of environment variables that many programs will look for to determine where they read and write files. This is particularly nice for keeping your <code>~</code> home directory from becoming littered with various dot-file config scripts.
 </p>
 <p>
   This is a growing standard on Linux but not the default on macOS. However it’s easy to set up!
@@ -126,10 +126,10 @@
 </span><span data-line="16"><span style="color:#D32F2F;">export</span><span style="color:#24292EFF;"> NPM_CONFIG_USERCONFIG</span><span style="color:#D32F2F;">=</span><span style="color:#22863A;">&quot;$XDG_CONFIG_HOME/npm/config&quot;</span>
 </span></code></pre>
 <p>
-  Many programs will now automatically start using these directories, and existing config files can be moved into the <code>~/.cache/{program}/</code> folders.
+  Many programs will now automatically start using these directories, and existing config files can be moved into <code>~/.config/{program}/</code> where supported.
 </p>
 <p>
-  If you’re writing distributing your own program which defines local configuration files, please do check if <code>$XDG_CONFIG_HOME</code> or <code>$XDG_CONFIG_DIRS</code> is set and if so prefer using XDG paths for your config files.
+  If you’re writing or distributing your own program which defines local configuration files, please do check if <code>$XDG_CONFIG_HOME</code> or <code>$XDG_CONFIG_DIRS</code> is set and if so prefer using XDG paths for your config files.
 </p>
 <section data-footnotes aria-label="footnotes">
   <ol>
@@ -215,7 +215,7 @@
     <id>https://leebyron.com/til/resolutions/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/resolutions/"/>
     <published>2024-01-01T20:54:31.000-08:00</published>
-    <updated>2024-01-02T07:05:48.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>resolutions</title>
     <author>
       <name>Lee Byron</name>
@@ -257,7 +257,7 @@
   <a href="#addendum-restoration-framework" data-anchor>Addendum: Restoration framework</a>
 </h2>
 <p>
-  To help explore ideas for restoration experiments, I’ve created a five-axis framework inspired by <a href="https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs" target="_blank">Maslow’s Heirarchy</a>, <a href="https://leebyron.com/til/ikigai/" target="_blank">Ikigai</a>, and <a href="https://en.wikipedia.org/wiki/Wellness_(alternative_medicine)" target="_blank">Dimensional Wellness</a>:
+  To help explore ideas for restoration experiments, I’ve created a five-axis framework inspired by <a href="https://en.wikipedia.org/wiki/Maslow%27s_hierarchy_of_needs" target="_blank">Maslow’s Hierarchy</a>, <a href="https://leebyron.com/til/ikigai/" target="_blank">Ikigai</a>, and <a href="https://en.wikipedia.org/wiki/Wellness_(alternative_medicine)" target="_blank">Dimensional Wellness</a>:
 </p>
 <ol start="1">
   <li>
@@ -295,7 +295,7 @@
     <id>https://leebyron.com/til/pace-layers/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/pace-layers/"/>
     <published>2023-10-10T11:51:58.000-07:00</published>
-    <updated>2023-10-10T19:20:45.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>pace layers</title>
     <author>
       <name>Lee Byron</name>
@@ -303,7 +303,7 @@
     </author>
     <category term="design"/>
     <content type="html"><![CDATA[<p>
-  Stewart Brand<a href="#fn:1" id="fn:1.ref" data-footnote-ref aria-label="note"><sup>1</sup></a>, in his book The Clock of Long Now, described the concept of pace layers: that within a society different groups move at different speeds. The relationship between layers creates both internal tension and desirable systemic effects, allowing for society to innovate and disrupt while simultaneously providing consistency and stability.
+  Stewart Brand<a href="#fn:1" id="fn:1.ref" data-footnote-ref aria-label="note"><sup>1</sup></a>, in his book The Clock of the Long Now, described the concept of pace layers: that within a society different groups move at different speeds. The relationship between layers creates both internal tension and desirable systemic effects, allowing for society to innovate and disrupt while simultaneously providing consistency and stability.
 </p>
 <p>
   <img src="../media/76b976f9e5a85ece.jpg" alt="pace_layering">
@@ -583,7 +583,7 @@
     <id>https://leebyron.com/til/four-thousand-weeks/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/four-thousand-weeks/"/>
     <published>2023-01-14T16:27:26.000-08:00</published>
-    <updated>2023-01-15T19:34:52.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>four thousand weeks</title>
     <author>
       <name>Lee Byron</name>
@@ -597,7 +597,7 @@
   Reflecting on the books I read last year, <a href="https://amzn.to/3GnJlR9" target="_blank">four thousand weeks</a> by Oliver Burkeman stuck with me the most. While pitched as yet another productivity management book, it’s something of a bait-and-switch tricking you into reading about philosophy. In particular directly acknowledging our own mortality and in fact pushing back on the idea of optimizing yourself to accomplish more.
 </p>
 <p>
-  I liked this book so much that I decided to build something of a <a href="https://leebyron.com/4000/" target="_blank">digital book report</a>. It contains some of the most salient excerpts, quotes, and themes quotes from the book. I hope you enjoy it and does a small part in helping you make the most of your own finitude.
+  I liked this book so much that I decided to build something of a <a href="https://leebyron.com/4000/" target="_blank">digital book report</a>. It contains some of the most salient excerpts, quotes, and themes from the book. I hope you enjoy it and does a small part in helping you make the most of your own finitude.
 </p>
 <a href="https://leebyron.com/4000/" target="_blank">
   <figure>
@@ -647,7 +647,7 @@
     <id>https://leebyron.com/til/notunes/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/notunes/"/>
     <published>2022-09-14T13:48:45.000-07:00</published>
-    <updated>2022-09-14T20:57:26.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>noTunes</title>
     <author>
       <name>Lee Byron</name>
@@ -655,7 +655,7 @@
     </author>
     <category term="mac"/>
     <content type="html"><![CDATA[<p>
-  There’s many things I love about Apple’s software and OS, but one thing that feels particularly… monopolistic, and also annoying, is how the Apple Music app opens automatically whenever you connect bluetooth headphones. I literally never want this. This is behavior that cannot be disabled, the Apple Music cannot be uninstalled. What to do?
+  There are many things I love about Apple’s software and OS, but one thing that feels particularly… monopolistic, and also annoying, is how the Apple Music app opens automatically whenever you connect Bluetooth headphones. I literally never want this. This is behavior that cannot be disabled, the Apple Music cannot be uninstalled. What to do?
 </p>
 <p>
   The <a href="https://github.com/tombonez/noTunes" target="_blank">noTunes</a> app is an incredibly simple (open source!) app which solves exactly this problem. More specifically it just keeps the Apple Music app from opening at all, or lets you launch a replacement app if you so choose.
@@ -671,7 +671,7 @@
     <id>https://leebyron.com/til/brewfile/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/brewfile/"/>
     <published>2022-09-13T15:47:21.000-07:00</published>
-    <updated>2022-09-13T23:04:23.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>Brewfile</title>
     <author>
       <name>Lee Byron</name>
@@ -703,7 +703,7 @@
   The final result is that setting up a new machine with a list of apps I use is pretty easy, as is keeping that install base the same across a few computers I use. Brew alias makes it easy to keep everything correct.
 </p>
 <p>
-  For personal machines, this has been much more simple and useable than Vagrant, Ansible, or other more professional environment management tool.
+  For personal machines, this has been much more simple and useable than Vagrant, Ansible, or other more professional environment management tools.
 </p>]]></content>
     <rights>© 2022 Lee Byron ⸱ licensed under CC BY 4.0</rights>
   </entry>
@@ -741,7 +741,7 @@ To push the current branch and set the remote as upstream, use
     <id>https://leebyron.com/til/time-impact-of-kids/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/time-impact-of-kids/"/>
     <published>2022-08-12T09:39:04.000-07:00</published>
-    <updated>2024-10-18T22:10:13.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>time impact of kids</title>
     <author>
       <name>Lee Byron</name>
@@ -783,7 +783,7 @@ To push the current branch and set the remote as upstream, use
   </li>
   <li>
     <p>
-      <strong>Childcare</strong> is the time I spend with my kids, almost always with my wife as well. We’re privileged to have our older son in 9-5 preschool and an amazing nanny through the day for our baby. Despite this help, time spend on the morning routine, dinner, bedtime routine, and weekends sure adds up.
+      <strong>Childcare</strong> is the time I spend with my kids, almost always with my wife as well. We’re privileged to have our older son in 9-5 preschool and an amazing nanny through the day for our baby. Despite this help, time spent on the morning routine, dinner, bedtime routine, and weekends sure adds up.
     </p>
   </li>
 </ul>
@@ -868,7 +868,7 @@ To push the current branch and set the remote as upstream, use
     <id>https://leebyron.com/til/meetingbar/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/meetingbar/"/>
     <published>2022-02-11T23:08:10.000-08:00</published>
-    <updated>2022-02-12T07:24:31.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>meetingbar</title>
     <author>
       <name>Lee Byron</name>
@@ -876,7 +876,7 @@ To push the current branch and set the remote as upstream, use
     </author>
     <category term="mac"/>
     <content type="html"><![CDATA[<p>
-  As a manager I live and die by my calendar. While Google Calendar gives me a birds-eye view, what I need at a glance is where I’m supposed to be and how I’m supposed to get there. I’ve tried many plugins and apps and my favorite is incredibly simple: <a href="https://github.com/leits/MeetingBar" target="_blank">MeetingBar</a>.
+  As a manager I live and die by my calendar. While Google Calendar gives me a bird’s-eye view, what I need at a glance is where I’m supposed to be and how I’m supposed to get there. I’ve tried many plugins and apps and my favorite is incredibly simple: <a href="https://github.com/leits/MeetingBar" target="_blank">MeetingBar</a>.
 </p>
 <p>
   MeetingBar sits in your menu bar and at a glance shows either your next meeting along with a countdown until it starts or your current meeting and time remaining. Click to drop open a menu with an item for each calendar entry for the day. Choose an item to immediately open the attached Google Meet or Zoom link.
@@ -895,7 +895,7 @@ To push the current branch and set the remote as upstream, use
     <id>https://leebyron.com/til/smooth-scrolling/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/smooth-scrolling/"/>
     <published>2022-01-30T21:27:10.000-08:00</published>
-    <updated>2022-01-31T05:37:08.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>smooth scrolling</title>
     <author>
       <name>Lee Byron</name>
@@ -906,7 +906,7 @@ To push the current branch and set the remote as upstream, use
   Browser’s automatic scrolling behavior has traditionally been very jumpy, with developers needing to write custom JavaScript code to simulate a smooth scroll. However thanks to the <a href="https://www.w3.org/TR/cssom-view-1/#smooth-scrolling" target="_blank">smooth scrolling</a> specification, browsers over the years have adopted an API for CSS and JavaScript to natively smooth scroll.
 </p>
 <p>
-  When clicking an anchor link, the transition be can be smoothed by adding the <code>scroll-behavior</code> rule to the root element.
+  When clicking an anchor link, the transition can be smoothed by adding the <code>scroll-behavior</code> rule to the root element.
 </p>
 <pre data-code-block data-lang="css"><code><span data-line="1"><span style="color:#6F42C1;">:root</span><span style="color:#24292EFF;"> {</span>
 </span><span data-line="2"><span style="color:#24292EFF;">  </span><span style="color:#1976D2;">scroll-behavior</span><span style="color:#D32F2F;">:</span><span style="color:#24292EFF;"> </span><span style="color:#1976D2;">smooth</span><span style="color:#24292EFF;">;</span>
@@ -1074,7 +1074,7 @@ To push the current branch and set the remote as upstream, use
     <id>https://leebyron.com/til/vim-time-travel/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/vim-time-travel/"/>
     <published>2022-01-26T22:35:11.000-08:00</published>
-    <updated>2022-01-27T06:54:25.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>vim time travel</title>
     <author>
       <name>Lee Byron</name>
@@ -1082,7 +1082,7 @@ To push the current branch and set the remote as upstream, use
     </author>
     <category term="vim"/>
     <content type="html"><![CDATA[<p>
-  To undo and redo in Vim, use <code>u</code> and <code>⌃⇧R</code> (“CTRL-R” in Vim lingo, note the capital R) respectively. This works as you’d expect, but there are a few shortcomings:
+  To undo and redo in Vim, use <code>u</code> and <code>⌃R</code> (“CTRL-R” in Vim lingo) respectively. This works as you’d expect, but there are a few shortcomings:
 </p>
 <ul>
   <li>
@@ -1272,7 +1272,7 @@ To push the current branch and set the remote as upstream, use
     <id>https://leebyron.com/til/staff-eng-archetypes/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/staff-eng-archetypes/"/>
     <published>2022-01-24T21:35:13.000-08:00</published>
-    <updated>2022-01-26T07:13:12.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>staff eng archetypes</title>
     <author>
       <name>Lee Byron</name>
@@ -1394,7 +1394,7 @@ To push the current branch and set the remote as upstream, use
     </li>
     <li id="fn:staff-plus">
       <p>
-        Some companies define titles beyond Staff Eng, like “Senior Staff Eng”, “Principle Eng”, “Distinguished Eng”, “Architect”, or “Technical Fellow”. What I share here is also true for these engineers, just further into the limit. These are often collectively referred to as “Staff+ Eng”.
+        Some companies define titles beyond Staff Eng, like “Senior Staff Eng”, “Principal Eng”, “Distinguished Eng”, “Architect”, or “Technical Fellow”. What I share here is also true for these engineers, just further into the limit. These are often collectively referred to as “Staff+ Eng”.
       </p>
       <a href="#fn:staff-plus.ref" data-footnote-backref aria-label="return">↩</a>
     </li>
@@ -1412,7 +1412,7 @@ To push the current branch and set the remote as upstream, use
     <id>https://leebyron.com/til/ikigai/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/ikigai/"/>
     <published>2022-01-23T11:31:22.000-08:00</published>
-    <updated>2023-07-24T16:57:58.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>ikigai</title>
     <author>
       <name>Lee Byron</name>
@@ -1420,7 +1420,7 @@ To push the current branch and set the remote as upstream, use
     </author>
     <category term="career"/>
     <content type="html"><![CDATA[<p>
-  Years ago I came across the concept of “Ikigai” (or “life’s reason”) in <a href="https://theviewinside.me/what-is-your-ikigai/" target="_blank">a blog post</a>, along with an explanatory four-axis venn diagram<a href="#fn:meme-seeding" id="fn:meme-seeding.ref" data-footnote-ref aria-label="note"><sup>1</sup></a>. It introduced the idea of honing in on a life’s purpose by way of doing what you’re good at, what you enjoy, what the world needs, and what you can be paid for. This really resonated with me.
+  Years ago I came across the concept of “Ikigai” (or “life’s reason”) in <a href="https://theviewinside.me/what-is-your-ikigai/" target="_blank">a blog post</a>, along with an explanatory four-axis Venn diagram<a href="#fn:meme-seeding" id="fn:meme-seeding.ref" data-footnote-ref aria-label="note"><sup>1</sup></a>. It introduced the idea of honing in on a life’s purpose by way of doing what you’re good at, what you enjoy, what the world needs, and what you can be paid for. This really resonated with me.
 </p>
 <p>
   I find this model a helpful tool in thinking about my own career, but it’s important to remember that it’s just that: a model. While I like the framework, as I’ve read more about Ikigai I also have some real concerns with it:
@@ -1438,26 +1438,26 @@ To push the current branch and set the remote as upstream, use
   </li>
   <li>
     <p>
-      The origins of Ikigai’s introduction to English readers is via a <a href="http://www.ted.com/talks/dan_buettner_how_to_live_to_be_100" target="_blank">TED talk</a> on the unusual lives of centenarians in Okinawa, Japan which don’t seem to relate to the venn diagram; where did that come from?
+      The origins of Ikigai’s introduction to English readers is via a <a href="http://www.ted.com/talks/dan_buettner_how_to_live_to_be_100" target="_blank">TED talk</a> on the unusual lives of centenarians in Okinawa, Japan which don’t seem to relate to the Venn diagram; where did that come from?
     </p>
   </li>
 </ul>
 <p>
-  These concerns turn out to be valid. In fact the origin of this venn diagram is not Japanese at all, but instead comes from a book by Spanish Astrologist, Andrés Zuzunaga. <a href="https://theviewinside.me/what-is-your-ikigai/" target="_blank">Marc Winn’s blog post</a> combined <a href="https://www.cosmograma.com/proposito.php" target="_blank">Andrés Zuzunaga’s original graphic</a> with the idea of Ikigai presented in <a href="http://www.ted.com/talks/dan_buettner_how_to_live_to_be_100" target="_blank">Dan Buettner’s TED talk</a> and voilà, a meme!
+  These concerns turn out to be valid. In fact the origin of this Venn diagram is not Japanese at all, but instead comes from a book by Spanish Astrologist, Andrés Zuzunaga. <a href="https://theviewinside.me/what-is-your-ikigai/" target="_blank">Marc Winn’s blog post</a> combined <a href="https://www.cosmograma.com/proposito.php" target="_blank">Andrés Zuzunaga’s original graphic</a> with the idea of Ikigai presented in <a href="http://www.ted.com/talks/dan_buettner_how_to_live_to_be_100" target="_blank">Dan Buettner’s TED talk</a> and voilà, a meme!
 </p>
 <p>
-  Despite it’s shortcomings and misappropriation I still really like this mental model for considering career progression and debugging gaps in a sense of fulfillment. Here’s my translation of <a href="https://www.cosmograma.com/proposito.php" target="_blank">Andrés Zuzunaga’s original graphic</a> in English:
+  Despite its shortcomings and misappropriation I still really like this mental model for considering career progression and debugging gaps in a sense of fulfillment. Here’s my translation of <a href="https://www.cosmograma.com/proposito.php" target="_blank">Andrés Zuzunaga’s original graphic</a> in English:
 </p>
 <p>
   <img src="../media/82b332968f3e80ff.svg" alt="purpose.svg">
 </p>
 <p>
-  Ikigai is still a very real concept, just not the same one as presented by most of these blog posts and books. Japanese neuroscientist Ken Mogi (who has also written a book on Ikigai, mostly about food) has <a href="https://youtu.be/a_2RIydy_NQ" target="_blank">a video</a> addressing this venn diagram with an attempt to bring the term back to an original intent. In the video he proposes a new (crude, hand-drawn) diagram to take its place with two distinct changes:
+  Ikigai is still a very real concept, just not the same one as presented by most of these blog posts and books. Japanese neuroscientist Ken Mogi (who has also written a book on Ikigai, mostly about food) has <a href="https://youtu.be/a_2RIydy_NQ" target="_blank">a video</a> addressing this Venn diagram with an attempt to bring the term back to an original intent. In the video he proposes a new (crude, hand-drawn) diagram to take its place with two distinct changes:
 </p>
 <ul>
   <li>
     <p>
-      The four circles of the venn diagram are replaced with two axis: small to big and private to public.
+      The four circles of the Venn diagram are replaced with two axes: small to big and private to public.
     </p>
   </li>
   <li>
@@ -1582,7 +1582,7 @@ To push the current branch and set the remote as upstream, use
     <id>https://leebyron.com/til/bat-a-cat-with-wings/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/bat-a-cat-with-wings/"/>
     <published>2022-01-20T23:42:20.000-08:00</published>
-    <updated>2022-01-21T08:53:04.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>bat, a cat with wings</title>
     <author>
       <name>Lee Byron</name>
@@ -1602,7 +1602,7 @@ To push the current branch and set the remote as upstream, use
   There’s a better way…
 </p>
 <p>
-  Use <a href="https://github.com/sharkdp/bat" target="_blank"><code>bat</code></a>, it’s just <code>cat</code> but with wings. It syntax highlights, it shows line numbers, it intelligently pipes to <code>less</code> (if it needs to), it even integrates with <code>git</code> to point out modified lines. It knows where its running and where its printing and falls back to the simple thing when you just need it to <code>cat</code> a file.
+  Use <a href="https://github.com/sharkdp/bat" target="_blank"><code>bat</code></a>, it’s just <code>cat</code> but with wings. It syntax highlights, it shows line numbers, it intelligently pipes to <code>less</code> (if it needs to), it even integrates with <code>git</code> to point out modified lines. It knows where it’s running and where it’s printing and falls back to the simple thing when you just need it to <code>cat</code> a file.
 </p>
 <p>
   <img src="../media/37d23ef3d437ac42.png" alt="bat! it's got wings">
@@ -1613,7 +1613,7 @@ To push the current branch and set the remote as upstream, use
 <pre data-code-block data-lang="sh"><code><span data-line="1"><span style="color:#6F42C1;">brew</span><span style="color:#24292EFF;"> </span><span style="color:#2B5581;">install</span><span style="color:#24292EFF;"> </span><span style="color:#2B5581;">bat</span>
 </span></code></pre>
 <p>
-  One more thing. Combine <code>bat</code> with <code>prettier</code> as <a href="https://github.com/eth-p/bat-extras/blob/master/doc/prettybat.md" target="_blank"><code>prettybat</code></a>, or with <code>man</code> as <a href="https://github.com/eth-p/bat-extras/blob/master/doc/batman.md" target="_blank"><code>batman</code></a>, a few of many bonus tools that comes with <a href="https://github.com/eth-p/bat-extras/blob/master/README.md#installation" target="_blank"><code>bat-extras</code></a>.
+  One more thing. Combine <code>bat</code> with <code>prettier</code> as <a href="https://github.com/eth-p/bat-extras/blob/master/doc/prettybat.md" target="_blank"><code>prettybat</code></a>, or with <code>man</code> as <a href="https://github.com/eth-p/bat-extras/blob/master/doc/batman.md" target="_blank"><code>batman</code></a>, a few of many bonus tools that come with <a href="https://github.com/eth-p/bat-extras/blob/master/README.md#installation" target="_blank"><code>bat-extras</code></a>.
 </p>]]></content>
     <rights>© 2022 Lee Byron ⸱ licensed under CC BY 4.0</rights>
   </entry>
@@ -1621,7 +1621,7 @@ To push the current branch and set the remote as upstream, use
     <id>https://leebyron.com/til/launch-control/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/launch-control/"/>
     <published>2022-01-19T23:07:38.000-08:00</published>
-    <updated>2022-01-20T08:00:22.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>launch control</title>
     <author>
       <name>Lee Byron</name>
@@ -1635,10 +1635,10 @@ To push the current branch and set the remote as upstream, use
   The man page for <a href="x-man-page://launchctl">launchctl</a> is not particularly helpful, so it required some searching and experimenting to understand. This, along with <a href="x-man-page://launchd">launchd</a>, are a powerful system for configuring services within the operating system. One way launchd determines that a service should be started is by watching for changes to a file. Perfect.
 </p>
 <p>
-  A “service” is any executable program (like a shell script or a JavaScript file) and a configuration plist file placed in a specific location. For example, lets set up a service that runs a website builder every time a source file is updated.
+  A “service” is any executable program (like a shell script or a JavaScript file) and a configuration plist file placed in a specific location. For example, let’s set up a service that runs a website builder every time a source file is updated.
 </p>
 <p>
-  Here, <code>~/Library/LaunchAgents/com.leebyron.website-agent.plist</code> defines the name of my agent, the program to run, where to write standard output, and the path to watch. Changes to that path will run my program. Note that the program is not run inside a shell, so a node script needs to provide a full path to the node executable, rather than a executable “hash bang”.
+  Here, <code>~/Library/LaunchAgents/com.leebyron.website-agent.plist</code> defines the name of my agent, the program to run, where to write standard output, and the path to watch. Changes to that path will run my program. Note that the program is not run inside a shell, so a node script needs to provide a full path to the node executable, rather than an executable “hash bang”.
 </p>
 <pre data-code-block data-lang="xml"><code><span data-line="1"><span style="color:#24292EFF;">&lt;?</span><span style="color:#22863A;">xml</span><span style="color:#6F42C1;"> version</span><span style="color:#24292EFF;">=</span><span style="color:#22863A;">&quot;1.0&quot;</span><span style="color:#6F42C1;"> encoding</span><span style="color:#24292EFF;">=</span><span style="color:#22863A;">&quot;UTF-8&quot;</span><span style="color:#24292EFF;">?&gt;</span>
 </span><span data-line="2"><span style="color:#24292EFF;">&lt;!</span><span style="color:#D32F2F;">DOCTYPE</span><span style="color:#24292EFF;"> plist PUBLIC &quot;-//Apple Computer//DTD PLIST 1.0//EN&quot; &quot;http://www.apple.com/DTDs/PropertyList-1.0.dtd&quot;&gt;</span>
@@ -1843,7 +1843,7 @@ To push the current branch and set the remote as upstream, use
     <id>https://leebyron.com/til/remove-mac-desktop/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/remove-mac-desktop/"/>
     <published>2022-01-13T21:32:26.000-08:00</published>
-    <updated>2025-01-13T06:40:02.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>how to remove the mac desktop</title>
     <author>
       <name>Lee Byron</name>
@@ -1872,7 +1872,7 @@ To push the current branch and set the remote as upstream, use
       Disable the Desktop folder from the desktop, and restart Finder
     </p>
     <pre data-code-block data-lang="sh"><code><span data-line="1"><span style="color:#6F42C1;">defaults</span><span style="color:#24292EFF;"> </span><span style="color:#2B5581;">write</span><span style="color:#24292EFF;"> </span><span style="color:#2B5581;">com.apple.finder</span><span style="color:#24292EFF;"> </span><span style="color:#2B5581;">CreateDesktop</span><span style="color:#24292EFF;"> </span><span style="color:#1976D2;">false</span>
-</span><span data-line="2"><span style="color:#6F42C1;">Killall</span><span style="color:#24292EFF;"> </span><span style="color:#2B5581;">Finder</span>
+</span><span data-line="2"><span style="color:#6F42C1;">killall</span><span style="color:#24292EFF;"> </span><span style="color:#2B5581;">Finder</span>
 </span></code></pre>
   </li>
   <li>
@@ -1984,7 +1984,7 @@ To push the current branch and set the remote as upstream, use
     <id>https://leebyron.com/til/leap/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/leap/"/>
     <published>2022-01-12T20:01:10.000-08:00</published>
-    <updated>2023-07-24T16:57:58.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>leap®</title>
     <author>
       <name>Lee Byron</name>
@@ -2034,7 +2034,7 @@ To push the current branch and set the remote as upstream, use
   This is so different from what we’re used to that it seems like it might be frustrating to use and rightfully part of history instead of current kit, but I find this inspiring. I wish I could get my computer to work this way!
 </p>
 <p>
-  I’ve been using VIM exclusively the last few weeks and trying to get used to it. I’m realizing that I spend way more time <em>moving around</em> then I actually do typing new things. I’ve come to really appreciate the <code>/</code> and <code>?</code> commands which search ahead and back for some text to move towards. It’s very powerful, but slightly awkward to use, so I find myself not using it as much as I should. Having that functionality under my thumbs would feel like a super power.
+  I’ve been using VIM exclusively the last few weeks and trying to get used to it. I’m realizing that I spend way more time <em>moving around</em> than I actually do typing new things. I’ve come to really appreciate the <code>/</code> and <code>?</code> commands which search ahead and back for some text to move towards. It’s very powerful, but slightly awkward to use, so I find myself not using it as much as I should. Having that functionality under my thumbs would feel like a super power.
 </p>
 <p>
   There aren’t that many Canon Cats still floating around, but if you want to get a feel for what using one of these is like, you can run its <a href="https://archive.org/details/canoncat" target="_blank">software in emulation mode</a> thanks to the Internet Archive! How to use this is not very clear, but here’s what I figured out so far:
@@ -2108,7 +2108,7 @@ To push the current branch and set the remote as upstream, use
     </li>
     <li id="fn:hth">
       <p>
-        Jef Raskin briefly discussed the Canon Cat’s Leap innovation in an <a href="https://youtu.be/1qvrOEExlps?t=1337" target="_blank">Feb 1992 episode</a> of High Tech Heros, a public access show from Los Altos.
+        Jef Raskin briefly discussed the Canon Cat’s Leap innovation in a <a href="https://youtu.be/1qvrOEExlps?t=1337" target="_blank">Feb 1992 episode</a> of High Tech Heros, a public access show from Los Altos.
       </p>
       <a href="#fn:hth.ref" data-footnote-backref aria-label="return">↩</a>
     </li>
@@ -2140,7 +2140,7 @@ To push the current branch and set the remote as upstream, use
     </id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/meta-tags-and-the-semantic-web/"/>
     <published>2022-01-11T22:53:30.000-08:00</published>
-    <updated>2023-07-24T16:57:58.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>meta tags &amp; the semantic web</title>
     <author>
       <name>Lee Byron</name>
@@ -2151,7 +2151,7 @@ To push the current branch and set the remote as upstream, use
   For better or worse these days a lot of the web is consumed via an aggregator platform. Search engines like Google, or Duck Duck Go, and social media like Facebook, Twitter, Reddit, and Mastodon. When links are displayed on these platforms, they use available metadata to give as rich a preview as possible.
 </p>
 <p>
-  This is the reality of the branch of the multiverse we find ourselves in tracing back to a quote from Sir Tim Berners Lee from <a href="https://youtu.be/vG8WpLr6y_U?" target="_blank">1999</a>:
+  This is the reality of the branch of the multiverse we find ourselves in tracing back to a quote from Sir Tim Berners-Lee from <a href="https://youtu.be/vG8WpLr6y_U?" target="_blank">1999</a>:
 </p>
 <blockquote>
   <p>
@@ -2159,7 +2159,7 @@ To push the current branch and set the remote as upstream, use
   </p>
 </blockquote>
 <p>
-  Some variation of this is is right…
+  Some variation of this is right…
 </p>
 <p>
   However, for us Webmasters, it’s tough to keep track of the peculiarities of how each platform would like to consume semantic information. Having just added some meta data to this very page, I’ll drop some links and tl;dr of what I learned along the way:
@@ -2167,7 +2167,7 @@ To push the current branch and set the remote as upstream, use
 <ul>
   <li>
     <p>
-      <a href="https://www.w3.org/RDF/" target="_blank">RDF</a> (Resource Description Language) and <a href="https://en.wikipedia.org/wiki/Web_Ontology_Language" target="_blank">OWL</a> (Web Ontology Language) were early standards that live on. They don’t get a lot of direct practical use<a href="#fn:rdfa" id="fn:rdfa.ref" data-footnote-ref aria-label="note"><sup>1</sup></a>. There is also <a href="https://microformats.io/" target="_blank">microformats</a> which still has some use, but is no longer preferred.
+      <a href="https://www.w3.org/RDF/" target="_blank">RDF</a> (Resource Description Framework) and <a href="https://en.wikipedia.org/wiki/Web_Ontology_Language" target="_blank">OWL</a> (Web Ontology Language) were early standards that live on. They don’t get a lot of direct practical use<a href="#fn:rdfa" id="fn:rdfa.ref" data-footnote-ref aria-label="note"><sup>1</sup></a>. There is also <a href="https://microformats.io/" target="_blank">microformats</a> which still has some use, but is no longer preferred.
     </p>
   </li>
   <li>
@@ -2271,7 +2271,7 @@ To push the current branch and set the remote as upstream, use
     <id>https://leebyron.com/til/ascii-table/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/ascii-table/"/>
     <published>2022-01-09T23:49:50.000-08:00</published>
-    <updated>2023-07-24T16:57:58.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>ascii table</title>
     <author>
       <name>Lee Byron</name>
@@ -2316,7 +2316,7 @@ To push the current branch and set the remote as upstream, use
   <ol>
     <li id="fn:actually-utf8">
       <p>
-        These days it’s really UTF-8 thats ubiquitous.
+        These days it’s really UTF-8 that’s ubiquitous.
       </p>
       <a href="#fn:actually-utf8.ref" data-footnote-backref aria-label="return">↩</a>
     </li>
@@ -2330,19 +2330,19 @@ To push the current branch and set the remote as upstream, use
     </id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/setup-a-simple-screencast/"/>
     <published>2022-01-07T22:35:43.000-08:00</published>
-    <updated>2022-01-12T08:47:25.000+00:00</updated>
-    <title>setup a simple screencast</title>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
+    <title>set up a simple screencast</title>
     <author>
       <name>Lee Byron</name>
       <uri>https://leebyron.com</uri>
     </author>
     <content type="html"><![CDATA[<p>
-  There’s plenty of good software out there for screencasting, but if you’re in a pinch Quicktime Player does a solid job with a bit of prep.
+  There’s plenty of good software out there for screencasting, but if you’re in a pinch QuickTime Player does a solid job with a bit of prep.
 </p>
 <ol start="1">
   <li>
     <p>
-      Get a clear desktop and open all windows you want to screencast, not full screened. Also open Quicktime Player.
+      Get a clear desktop and open all windows you want to screencast, not full screened. Also open QuickTime Player.
     </p>
     <ul>
       <li>
@@ -2404,7 +2404,7 @@ To push the current branch and set the remote as upstream, use
     <id>https://leebyron.com/til/markdown-footnotes/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/markdown-footnotes/"/>
     <published>2022-01-06T22:58:33.000-08:00</published>
-    <updated>2023-07-24T16:57:58.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>markdown footnotes</title>
     <author>
       <name>Lee Byron</name>
@@ -2420,7 +2420,7 @@ To push the current branch and set the remote as upstream, use
 <pre data-code-block data-lang="markdown"><code><span data-line="1"><span style="color:#24292EFF;">order in which they are referenced[</span><span style="color:#D32F2F;">^a-note</span><span style="color:#24292EFF;">].</span>
 </span></code></pre>
 <p>
-  A footnote definition is formatted exactly like link reference definitions<a href="#fn:needs-cr" id="fn:needs-cr.ref" data-footnote-ref aria-label="note"><sup>2</sup></a>: in a box followed by a comma.
+  A footnote definition is formatted exactly like link reference definitions<a href="#fn:needs-cr" id="fn:needs-cr.ref" data-footnote-ref aria-label="note"><sup>2</sup></a>: in a box followed by a colon.
 </p>
 <pre data-code-block data-lang="markdown"><code><span data-line="1"><span style="color:#24292EFF;">[</span><span style="color:#D32F2F;">^a-note</span><span style="color:#24292EFF;">]: Despite footnotes appearing numbered, the identifier can be any text.</span>
 </span><span data-line="2"><span style="color:#24292EFF;">This is helpful if you may add more notes later and don't want to be bothered to</span>
@@ -2516,7 +2516,7 @@ To push the current branch and set the remote as upstream, use
     <id>https://leebyron.com/til/changing-a-word-in-vim/</id>
     <link rel="alternate" type="text/html" href="https://leebyron.com/til/changing-a-word-in-vim/"/>
     <published>2022-01-03T16:34:57.000-08:00</published>
-    <updated>2022-01-12T08:47:25.000+00:00</updated>
+    <updated>2026-12-15T16:53:05.000+00:00</updated>
     <title>changing a word in vim</title>
     <author>
       <name>Lee Byron</name>
@@ -2524,7 +2524,7 @@ To push the current branch and set the remote as upstream, use
     </author>
     <category term="vim"/>
     <content type="html"><![CDATA[<p>
-  The <code>c</code> key starts a chord to change something. This is super useful for changing the word under the cursor. <code>cw</code> will change from the current position until the end of the next word, and <code>ciw</code> will change the whole word under the cursor (read: <code>c</code>hange <code>i</code>n <code>w</code>ord).
+  The <code>c</code> key starts a chord to change something. This is super useful for changing the word under the cursor. <code>cw</code> will change from the current position through the end of the current word, and <code>ciw</code> will change the whole word under the cursor (read: <code>c</code>hange <code>i</code>n <code>w</code>ord).
 </p>
 <hr>
 <p>
