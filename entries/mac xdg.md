@@ -9,8 +9,8 @@ I like a tidy computer. I [don't have a desktop](./remove-mac-desktop/) and I
 [organize my config files](https://github.com/leebyron/dotfiles) within XDG
 base directories.
 
-XDG base directories defines a [standard][xdg-base-dirs-standard] way to layout
-a user directory that's portable across environments and defines a set of
+XDG base directories define a [standard][xdg-base-dirs-standard] way to lay out
+a user directory that's portable across environments and define a set of
 environment variables that many programs will look for to determine where they
 read and write files. This is particularly nice for keeping your `~` home
 directory from becoming littered with various dot-file config scripts.
@@ -44,9 +44,9 @@ export NPM_CONFIG_USERCONFIG="$XDG_CONFIG_HOME/npm/config"
 ```
 
 Many programs will now automatically start using these directories, and
-existing config files can be moved into the `~/.cache/{program}/` folders.
+existing config files can be moved into `~/.config/{program}/` where supported.
 
-If you're writing distributing your own program which defines local
+If you're writing or distributing your own program which defines local
 configuration files, please do check if `$XDG_CONFIG_HOME` or
 `$XDG_CONFIG_DIRS` is set and if so prefer using XDG paths for your config
 files.

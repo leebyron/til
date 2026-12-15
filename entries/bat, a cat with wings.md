@@ -21,7 +21,7 @@ There's a better way...
 
 Use [`bat`], it's just `cat` but with wings. It syntax highlights, it shows line
 numbers, it intelligently pipes to `less` (if it needs to), it even integrates
-with `git` to point out modified lines. It knows where its running and where its
+with `git` to point out modified lines. It knows where it's running and where it's
 printing and falls back to the simple thing when you just need it to `cat` a
 file.
 
@@ -35,7 +35,7 @@ brew install bat
 ```
 
 One more thing. Combine `bat` with `prettier` as [`prettybat`], or with `man` as
-[`batman`], a few of many bonus tools that comes with [`bat-extras`].
+[`batman`], a few of many bonus tools that come with [`bat-extras`].
 
 [`bat`]: https://github.com/sharkdp/bat
 [homebrew]: https://formulae.brew.sh/formula/bat

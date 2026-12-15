@@ -18,7 +18,7 @@ the idea of optimizing yourself to accomplish more.
 
 I liked this book so much that I decided to build something of a
 [digital book report](https://leebyron.com/4000/). It contains some of the most
-salient excerpts, quotes, and themes quotes from the book. I hope you enjoy it
+salient excerpts, quotes, and themes from the book. I hope you enjoy it
 and does a small part in helping you make the most of your own finitude.
 
 <a href="https://leebyron.com/4000/" target="_blank">

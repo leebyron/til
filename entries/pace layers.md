@@ -5,7 +5,7 @@ date: 2023-10-10T11:51:58-07:00
 tags: design
 ---
 
-Stewart Brand[^1], in his book The Clock of Long Now, described the concept of
+Stewart Brand[^1], in his book The Clock of the Long Now, described the concept of
 pace layers: that within a society different groups move at different speeds.
 The relationship between layers creates both internal tension and desirable
 systemic effects, allowing for society to innovate and disrupt while

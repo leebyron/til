@@ -27,15 +27,15 @@ purples and teals of mushrooms and bacteria.
 ![Nausicaä of the Valley of the Wind](../media/90c3cb652c38016f.webp)
 
 Hayao Miyazaki is most known for his richer solarpunk-friendly style, but
-Nausicaä of the Valley of the Wind-his first film before founding
-Ghibli-explores a lot of this lunarpunk concepts.
+Nausicaä of the Valley of the Wind, which he made before co-founding Studio
+Ghibli, explores a lot of these lunarpunk concepts.
 
 [![ambio](../media/983e1d2e543336b3.jpg)](https://www.teresavandongen.com/Ambio)
 
 A lamp powered by bioluminescent bacteria. A beautiful object by designer Teresa
 van Dongen.
 
-Lunarpunk shares a lot of visual common ground with cyberpunk. The etherial glow
+Lunarpunk shares a lot of visual common ground with cyberpunk. The ethereal glow
 against a dark background and individualistic rebellion. Cyberpunk is fascinated
 by self-reliance, assembled computers (cyberdecks), and a blurred boundary
 between man and machine. Lunarpunk shares the self-reliance, but with a focus on
@@ -65,7 +65,7 @@ that could be wielded or surrendered to.
 [![Scavengers Reign](../media/dbfb2c444a53f04f.jpg)](https://www.imdb.com/title/tt21056886/?_ssoLoop=1)
 
 The absolutely stunning series Scavengers Reign explores this idea most deeply,
-following travelers lost on a foriegn world. The Mœbius-inspired illustration
+following travelers lost on a foreign world. The Mœbius-inspired illustration
 style is a best in class iteration of solarpunk and lunarpunk aesthetics.
 
 [![Annihilation](../media/2748447464524dd1.webp)](https://www.imdb.com/title/tt2798920/)
@@ -75,5 +75,5 @@ a darker world where nature is no longer in balance with the people around it.
 
 Lunarpunk's discordant tension of utopian ideals, individualistic focus, and a
 powerfully-alive nature presents a lot of interesting aesthetic and
-philosophical opportunities that, while not new, feels fresh against the flat
+philosophical opportunities that, while not new, feel fresh against the flat
 cyber-corporate aesthetic we're constantly surrounded by.

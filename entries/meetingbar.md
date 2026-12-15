@@ -6,7 +6,7 @@ tags: mac
 ---
 
 As a manager I live and die by my calendar. While Google Calendar gives me a
-birds-eye view, what I need at a glance is where I'm supposed to be and how I'm
+bird's-eye view, what I need at a glance is where I'm supposed to be and how I'm
 supposed to get there. I've tried many plugins and apps and my favorite is
 incredibly simple: [MeetingBar].
 

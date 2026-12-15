@@ -28,7 +28,7 @@ interchangeable. To grossly simplify:
 
 [^staff-plus]:
     Some companies define titles beyond Staff Eng, like "Senior Staff Eng",
-    "Principle Eng", "Distinguished Eng", "Architect", or "Technical Fellow".
+    "Principal Eng", "Distinguished Eng", "Architect", or "Technical Fellow".
     What I share here is also true for these engineers, just further into the
     limit. These are often collectively referred to as "Staff+ Eng".
 

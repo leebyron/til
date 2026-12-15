@@ -17,7 +17,7 @@ it collects stuff, things get lost there, I'm done with it.
 - Disable the Desktop folder from the desktop, and restart Finder
   ```sh
   defaults write com.apple.finder CreateDesktop false
-  Killall Finder
+  killall Finder
   ```
 - Open Finder, right click Desktop in sidebar and "Remove from Sidebar"
 

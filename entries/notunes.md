@@ -5,9 +5,9 @@ date: 2022-09-14T13:48:45-07:00
 tags: mac
 ---
 
-There's many things I love about Apple's software and OS, but one thing that
+There are many things I love about Apple's software and OS, but one thing that
 feels particularly... monopolistic, and also annoying, is how the Apple Music
-app opens automatically whenever you connect bluetooth headphones. I literally
+app opens automatically whenever you connect Bluetooth headphones. I literally
 never want this. This is behavior that cannot be disabled, the Apple Music
 cannot be uninstalled. What to do?
 

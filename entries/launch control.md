@@ -17,7 +17,7 @@ launchd determines that a service should be started is by watching for changes
 to a file. Perfect.
 
 A "service" is any executable program (like a shell script or a JavaScript file)
-and a configuration plist file placed in a specific location. For example, lets
+and a configuration plist file placed in a specific location. For example, let's
 set up a service that runs a website builder every time a source file is
 updated.
 
@@ -25,7 +25,7 @@ Here, `~/Library/LaunchAgents/com.leebyron.website-agent.plist` defines the name
 of my agent, the program to run, where to write standard output, and the path to
 watch. Changes to that path will run my program. Note that the program is not
 run inside a shell, so a node script needs to provide a full path to the node
-executable, rather than a executable "hash bang".
+executable, rather than an executable "hash bang".
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>

@@ -22,7 +22,7 @@ could be much more powerful, and the Cat has a couple tricks which show that he
 was truly onto something, most notably: _Leap_.
 
 [^hth]:
-    Jef Raskin briefly discussed the Canon Cat's Leap innovation in an
+    Jef Raskin briefly discussed the Canon Cat's Leap innovation in a
     [Feb 1992 episode](https://youtu.be/1qvrOEExlps?t=1337) of High Tech Heros,
     a public access show from Los Altos.
 
@@ -57,7 +57,7 @@ frustrating to use and rightfully part of history instead of current kit, but I
 find this inspiring. I wish I could get my computer to work this way!
 
 I've been using VIM exclusively the last few weeks and trying to get used to it.
-I'm realizing that I spend way more time _moving around_ then I actually do
+I'm realizing that I spend way more time _moving around_ than I actually do
 typing new things. I've come to really appreciate the `/` and `?` commands which
 search ahead and back for some text to move towards. It's very powerful, but
 slightly awkward to use, so I find myself not using it as much as I should.

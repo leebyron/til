@@ -11,7 +11,7 @@ Facebook, Twitter, Reddit, and Mastodon. When links are displayed on these
 platforms, they use available metadata to give as rich a preview as possible.
 
 This is the reality of the branch of the multiverse we find ourselves in tracing
-back to a quote from Sir Tim Berners Lee from
+back to a quote from Sir Tim Berners-Lee from
 [1999](https://youtu.be/vG8WpLr6y_U?):
 
 > I have a dream for the Web [in which computers] become capable of analyzing
@@ -20,14 +20,14 @@ back to a quote from Sir Tim Berners Lee from
 > but when it does, the day-to-day mechanisms of trade, bureaucracy and our
 > daily lives will be handled by machines talking to machines.
 
-Some variation of this is is right...
+Some variation of this is right...
 
 However, for us Webmasters, it's tough to keep track of the peculiarities of how
 each platform would like to consume semantic information. Having just added some
 meta data to this very page, I'll drop some links and tl;dr of what I learned
 along the way:
 
-- [RDF] (Resource Description Language) and [OWL] (Web Ontology Language) were
+- [RDF] (Resource Description Framework) and [OWL] (Web Ontology Language) were
   early standards that live on. They don't get a lot of direct practical
   use[^rdfa]. There is also [microformats] which still has some use, but is no
   longer preferred.
