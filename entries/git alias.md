@@ -18,8 +18,9 @@ git config --global alias.last 'log -1 HEAD'
 Now running `git last` is equivalent to `git log -1 HEAD`! This gets included
 into git help and shell completion.
 
-Another useful alias is `git unstage` to remove a file from the staging area,
-and `git discard` to discard unstaged changes.
+Use `git unstage` to take a file's changes out of your next commit without
+changing the file itself. Use `git discard` to throw away edits you haven't
+added with `git add`. It leaves anything you've already added alone.
 
 ```sh
 git config --global alias.unstage 'restore --staged'
