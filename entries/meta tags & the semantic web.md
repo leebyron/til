@@ -44,8 +44,7 @@ along the way:
 - [Twitter] uses Open Graph if it finds them, but adds "Card Tags". This is most
   helpful when you want something to appear slightly differently on Twitter vs
   Facebook.
-  - To preview a card, paste the URL into a new post on X (formerly Twitter).
-    You can see the preview without publishing the post.
+  - Paste a link into a draft post on X to see what a card will look like.
 - [Google] will also use Open Graph if it finds it, but prefers [JSON-LD].
   - There are
     [multiple validators](https://developers.google.com/search/docs/advanced/structured-data)
@@ -53,16 +52,20 @@ along the way:
     mature of these tools, I've found it least helpful in giving error messages.
     Caveat caelator.
 
-Paste a URL into the [Schema Markup Validator] to see what
-Schema.org data it finds on the page. It's handy for checking your markup,
-though each service gets to decide what to do with it.
+One last resource that I found very helpful was the structured data linter.[^linter]
+This tool understands just about all of the above. It's not all that helpful for
+understanding how any one service will interpret your page, but is very useful
+to ensure the meta data you expect is being found, and that there are no
+inconsistencies or other problems.
+
+[^linter]:
+    The linter is gone now. For Schema.org, try the [Schema Markup Validator].
 
 [^rdfa]:
     RDF actually does get a fair amount of practical use via [RDFa] (RDF for
     attributes) because it can markup existing HTML files as opposed to
     requiring separate XML files. In fact, this site uses RDFa to embed
-    licensing data in the footer! View the source of this page and search for
-    `cc:license` to see how.
+    licensing data in the footer! View source and look for `cc:license`.
 
 [^og-deck]: Facebook made an interesting
 [deck on the design decisions](https://www.scribd.com/doc/30715288/The-Open-Graph-Protocol-Design-Decisions)
